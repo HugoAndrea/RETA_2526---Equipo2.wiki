@@ -1,3 +1,19 @@
+# 11/05/2026: Iván Gómez
+
+## 👥 Asistencia a la jornada de trabajo
+Iván Gómez Morante ✅ Benjamín Rivero Ubarrieta ❌ Gleb Nesterov ✅ Hugo Andrea Olmo ✅ David Chisca Popescu ✅ Lara Hoyuela Solar ❌
+## ⚠️ Problemas e incidencias
+la conexion entre el usuario, el servidor de servicios y la base de datos
+## ✅ Solución de problemas e incidencias
+modificar el fireworld, configurar el mysql y el ssh
+## 🔨 Lo que hicimos hoy
+configurar la maquina virtual, continuar con documentación, con la web, con la aplicación java y empezar a ver el swing.
+## 📋 Lo que vamos a hacer en la próxima sesión
+continuar con lo citado anteriormente
+## ⏳ Tareas retrasadas y finalizadas
+
+## 💬 Aspectos que mejorar y otras observaciones
+
 # 08/05/2026: Gleb Nesterov
 
 ## 👥 Asistencia a la jornada de trabajo
