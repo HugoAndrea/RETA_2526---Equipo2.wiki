@@ -1,5 +1,5 @@
-13/05/2026
 
+# 13/05/2026
 ## 👥 Asistencia a la jornada de trabajo
 Iván Gómez Morante ✅
 Benjamín Rivero Ubarrieta ✅
@@ -8,21 +8,20 @@ Hugo Andrea Olmo ✅
 David Chisca Popescu ✅
 Lara Hoyuela Solar ❌
 ## ⚠️ Problemas e incidencias
-La configuración de la tarjeta de red de la mv 2 no guardaba los cambios al reiniciarse.
-## ✅ Solución de problemas e incidencias
-Cambiar y añadir nueva configuración en archivos de texto.
+Problemas al meter la página web al servidor de servicios
+✅ Solución de problemas e incidencias
+Solución moviendo unas carpetas y tocando la configuración
 ## 🔨 Lo que hicimos hoy
-Mejorar la base de datos.
-Continuar con el desarrollo de la aplicación.
-Acabada la documentación de las MVs.
-Empezada la creación del diagrama de clases de la aplicación.
-## 📋 Lo que vamos a hacer en la próxima sesión
-Revisar la documentación de las MVs.
-Continuar con el desarrollo de la aplicación y de la página web.
-Hacer comprobaciones de las MVs.
-## ⏳ Tareas retrasadas y finalizadas
-Documentación de las MVs finalizada.
-## 💬 Aspectos que mejorar y otras observaciones
+Clase Exportacion PDF, Clase Exportacion CSV, Clase Enscriptador.
+Avance en la página web, tanto css como thml e informacion acerca del plano interactivo.
+Retoques a la documentación
+📋 Lo que vamos a hacer en la próxima sesión
+Continuar con la página web.
+Continuar con aplicación de java
+⏳ Tareas retrasadas y finalizadas
+Más de la mitad de aplicación de escritorio
+💬 Aspectos que mejorar y otras observaciones
+Estilo de la página web
 
 # 12/05/2026: Benjamín Rivero
 
