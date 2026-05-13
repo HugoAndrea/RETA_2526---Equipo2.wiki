@@ -1,3 +1,29 @@
+13/05/2026
+
+## 👥 Asistencia a la jornada de trabajo
+Iván Gómez Morante ✅
+Benjamín Rivero Ubarrieta ✅
+Gleb Nesterov ✅
+Hugo Andrea Olmo ✅
+David Chisca Popescu ✅
+Lara Hoyuela Solar ❌
+## ⚠️ Problemas e incidencias
+La configuración de la tarjeta de red de la mv 2 no guardaba los cambios al reiniciarse.
+## ✅ Solución de problemas e incidencias
+Cambiar y añadir nueva configuración en archivos de texto.
+## 🔨 Lo que hicimos hoy
+Mejorar la base de datos.
+Continuar con el desarrollo de la aplicación.
+Acabada la documentación de las MVs.
+Empezada la creación del diagrama de clases de la aplicación.
+## 📋 Lo que vamos a hacer en la próxima sesión
+Revisar la documentación de las MVs.
+Continuar con el desarrollo de la aplicación y de la página web.
+Hacer comprobaciones de las MVs.
+## ⏳ Tareas retrasadas y finalizadas
+Documentación de las MVs finalizada.
+## 💬 Aspectos que mejorar y otras observaciones
+
 # 12/05/2026: Benjamín Rivero
 
 ## 👥 Asistencia a la jornada de trabajo
