@@ -72,10 +72,6 @@ Redactar y corregir las Issues
 
 ## 👥 Asistencia a la jornada de trabajo
 Iván Gómez Morante ✅
-Benjamín# 07/05/2026: Benjamín Rivero
-
-## 👥 Asistencia a la jornada de trabajo
-Iván Gómez Morante ✅
 Benjamín Rivero Ubarrieta ✅
 Gleb Nesterov ✅
 Hugo Andrea Olmo ✅
