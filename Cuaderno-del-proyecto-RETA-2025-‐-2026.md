@@ -15,12 +15,12 @@ Solución moviendo unas carpetas y tocando la configuración
 Clase Exportacion PDF, Clase Exportacion CSV, Clase Enscriptador.
 Avance en la página web, tanto css como thml e informacion acerca del plano interactivo.
 Retoques a la documentación
-📋 Lo que vamos a hacer en la próxima sesión
+## 📋 Lo que vamos a hacer en la próxima sesión
 Continuar con la página web.
 Continuar con aplicación de java
-⏳ Tareas retrasadas y finalizadas
+## ⏳ Tareas retrasadas y finalizadas
 Más de la mitad de aplicación de escritorio
-💬 Aspectos que mejorar y otras observaciones
+## 💬 Aspectos que mejorar y otras observaciones
 Estilo de la página web
 
 # 12/05/2026: Benjamín Rivero
