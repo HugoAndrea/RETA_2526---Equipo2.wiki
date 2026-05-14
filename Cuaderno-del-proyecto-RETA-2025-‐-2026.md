@@ -1,4 +1,25 @@
 
+#14/05/2026
+
+##👥 Asistencia a la jornada de trabajo
+Iván Gómez Morante ✅
+Benjamín Rivero Ubarrieta ✅
+Gleb Nesterov ✅
+Hugo Andrea Olmo ✅
+David Chisca Popescu ✅
+Lara Hoyuela Solar ❌
+##⚠️ Problemas e incidencias
+Implementación de la imagen interactiva en la pagina web, dificultades para desarrollar java Swing debido a la poca experiencia y problemas en la base de datos debido a una foreing key.
+##✅ Solución de problemas e incidencias
+problema de la pagina web solucionado buscando información y uso de herramientas externas.
+##🔨 Lo que hicimos hoy
+Continuar con la pagina web, continuar con el diagrama de clases, inicio del java Swing, añadir triggers y comentarios a la base de datos.
+##📋 Lo que vamos a hacer en la próxima sesión
+Continuar con la pagina web, el diagrama de clases, el java Swing y revisión de la base de datos.
+##⏳ Tareas retrasadas y finalizadas
+Triggers finalizados.
+💬 Aspectos que mejorar y otras observaciones
+
 # 13/05/2026
 ## 👥 Asistencia a la jornada de trabajo
 Iván Gómez Morante ✅
