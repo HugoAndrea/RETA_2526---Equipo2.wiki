@@ -21,7 +21,7 @@ Diagrama de clases --> finalizada.
 Inmejorable👌.
 
 
-# 14/05/2026
+# 14/05/2026: Hugo Andrea
 
 ## 👥 Asistencia a la jornada de trabajo
 Iván Gómez Morante ✅
@@ -45,7 +45,7 @@ Continuar con aplicación de java
 Triggers finalizados.
 ## 💬 Aspectos que mejorar y otras observaciones
 
-# 13/05/2026
+# 13/05/2026: Gleb Nesterov
 ## 👥 Asistencia a la jornada de trabajo
 Iván Gómez Morante ✅
 Benjamín Rivero Ubarrieta ✅
