@@ -1,3 +1,25 @@
+# 15/05/2026: David Chisca
+
+## 👥 Asistencia a la jornada de trabajo
+Iván Gómez Morante ✅
+Benjamín Rivero Ubarrieta ✅
+Gleb Nesterov ✅
+Hugo Andrea Olmo ✅
+David Chisca Popescu ✅
+Lara Hoyuela Solar ❌
+## ⚠️ Problemas e incidencias
+Conexión del java a las maquinas virtuales.
+## ✅ Solución de problemas e incidencias
+No ha habido solución por el momento.
+## 🔨 Lo que hicimos hoy
+Clases de los frames del java swing, comentar la base de datos, conexión del java a las maquinas virtuales, diagrama de clases, continuación de la pagina web tanto html y java script.
+## 📋 Lo que vamos a hacer en la próxima sesión
+Terminar el java swing, conectar el java con las maquinas virtuales, comenzar con el diagrama de uso, continuar con el html de la pagina web y su respectivo css y java script.
+## ⏳ Tareas retrasadas y finalizadas
+Diagrama de clases --> finalizada.
+## 💬 Aspectos que mejorar y otras observaciones
+Inmejorable👌.
+
 
 # 14/05/2026
 
