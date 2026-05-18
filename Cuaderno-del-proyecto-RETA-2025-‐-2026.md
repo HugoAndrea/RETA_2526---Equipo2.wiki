@@ -1,3 +1,25 @@
+# 18/05/2026: Iván Gómez
+
+## 👥 Asistencia a la jornada de trabajo
+Iván Gómez Morante ✅
+Benjamín Rivero Ubarrieta ✅
+Gleb Nesterov ✅
+Hugo Andrea Olmo ✅
+David Chisca Popescu ✅
+Lara Hoyuela Solar ❌
+## ⚠️ Problemas e incidencias
+Conexión de la base de datos con el java.
+## ✅ Solución de problemas e incidencias
+No ha habido solución por el momento.
+## 🔨 Lo que hicimos hoy
+Conectar la base con el java, diagrama de clases finalizado y avanzar la web
+## 📋 Lo que vamos a hacer en la próxima sesión
+arreglar el login de la app, continuar la web y el diagrama de casos de uso
+## ⏳ Tareas retrasadas y finalizadas
+## 💬 Aspectos que mejorar y otras observaciones
+Inmejorable👌.
+
+
 # 15/05/2026: David Chisca
 
 ## 👥 Asistencia a la jornada de trabajo
