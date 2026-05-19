@@ -1,3 +1,25 @@
+# 19/05/2026: David Chisca
+
+## 👥 Asistencia a la jornada de trabajo
+Iván Gómez Morante ✅
+Benjamín Rivero Ubarrieta ✅
+Gleb Nesterov ✅
+Hugo Andrea Olmo ✅
+David Chisca Popescu ✅
+Lara Hoyuela Solar ❌
+## ⚠️ Problemas e incidencias
+Conexión de la página a la base de datos.
+## ✅ Solución de problemas e incidencias
+Corregir fallo en el java.
+## 🔨 Lo que hicimos hoy
+Testeo de la aplicación java y corrección de errores en la misma, diagrama de casos de uso y su documentación y comienzo de la documentación del diagrama de clases, conexión entre la aplicación y la base de datos y pruebas con las mismas, insertar valores en la base de datos, puliendo detallas en la web.
+## 📋 Lo que vamos a hacer en la próxima sesión
+Finalizar la web, acabar la documentación del diagrama de clases, documentación.
+## ⏳ Tareas retrasadas y finalizadas
+Documentación del diagrama de clases
+## 💬 Aspectos que mejorar y otras observaciones
+Inmejorable el grupo de los demonios
+
 # 18/05/2026: Iván Gómez
 
 ## 👥 Asistencia a la jornada de trabajo
