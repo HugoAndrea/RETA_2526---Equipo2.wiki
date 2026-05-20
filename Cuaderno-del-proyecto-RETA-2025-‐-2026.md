@@ -1,3 +1,26 @@
+# 20/05/2026: Benjamín Rivero
+
+## 👥 Asistencia a la jornada de trabajo
+Iván Gómez Morante ✅
+Benjamín Rivero Ubarrieta ✅
+Gleb Nesterov ✅
+Hugo Andrea Olmo ✅
+David Chisca Popescu ✅
+Lara Hoyuela Solar ❌
+## ⚠️ Problemas e incidencias
+Logeo en la aplicación debido a un fallo en la base de datos base de datos.
+Fallo en la aplicación java.
+## ✅ Solución de problemas e incidencias
+Corregir fallo en el script SQL.
+## 🔨 Lo que hicimos hoy
+Testeo de la aplicación java y corrección de errores en la misma, conexión entre la aplicación y la base de datos y pruebas con las mismas, finalización de la página web, mejora de la estructura de los issues.
+## 📋 Lo que vamos a hacer en la próxima sesión
+Crear el ejecutable .jar, acabar de poner a punto el repositorio, arreglar el problema de la aplicación, preparar la presentación del proyecto.
+## ⏳ Tareas retrasadas y finalizadas
+Finalizados: Web, documentación del diagrama de clases, documentación, aplicación funcional.
+## 💬 Aspectos que mejorar y otras observaciones
+Inmejorable.
+
 # 19/05/2026: David Chisca
 
 ## 👥 Asistencia a la jornada de trabajo
