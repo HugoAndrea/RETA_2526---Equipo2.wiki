@@ -15,7 +15,7 @@ Corregir fallo en el script SQL.
 ## 🔨 Lo que hicimos hoy
 Testeo de la aplicación java y corrección de errores en la misma, conexión entre la aplicación y la base de datos y pruebas con las mismas, finalización de la página web, mejora de la estructura de los issues.
 ## 📋 Lo que vamos a hacer en la próxima sesión
-Crear el ejecutable .jar, acabar de poner a punto el repositorio, arreglar el problema de la aplicación, preparar la presentación del proyecto.
+Crear el ejecutable .jar, hacer últimas comprobaciones de la aplicación y la web, acabar de poner a punto el repositorio y preparar la presentación del proyecto.
 ## ⏳ Tareas retrasadas y finalizadas
 Finalizados: Web, documentación del diagrama de clases, documentación, aplicación funcional.
 ## 💬 Aspectos que mejorar y otras observaciones
