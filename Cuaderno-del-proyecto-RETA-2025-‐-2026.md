@@ -7,17 +7,17 @@ Gleb Nesterov ✅
 Hugo Andrea Olmo ✅
 David Chisca Popescu ✅
 Lara Hoyuela Solar ❌
-##⚠️ Problemas e incidencias
+## ⚠️ Problemas e incidencias
 Ninguno.
-##✅ Solución de problemas e incidencias
+## ✅ Solución de problemas e incidencias
 Ninguno.
-##🔨 Lo que hicimos hoy
+## 🔨 Lo que hicimos hoy
 Acabar documentaciones, finalizar el gitHub, meter la pagina web final a la máquina virtual, crear el ejecutable de la aplicación y preparar la presentación del Reto.
-##📋 Lo que vamos a hacer en la próxima sesión
+## 📋 Lo que vamos a hacer en la próxima sesión
 Presentar el Reto.
-##⏳ Tareas retrasadas y finalizadas
+## ⏳ Tareas retrasadas y finalizadas
 Todas finalizadas.
-##💬 Aspectos que mejorar y otras observaciones
+## 💬 Aspectos que mejorar y otras observaciones
 Los demons.
 
 # 20/05/2026: Benjamín Rivero
