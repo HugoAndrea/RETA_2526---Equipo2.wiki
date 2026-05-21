@@ -1,3 +1,25 @@
+# 21/05/2026: Hugo Andrea
+
+## 👥 Asistencia a la jornada de trabajo
+Iván Gómez Morante ✅
+Benjamín Rivero Ubarrieta ✅
+Gleb Nesterov ✅
+Hugo Andrea Olmo ✅
+David Chisca Popescu ✅
+Lara Hoyuela Solar ❌
+##⚠️ Problemas e incidencias
+Ninguno.
+##✅ Solución de problemas e incidencias
+Ninguno.
+##🔨 Lo que hicimos hoy
+Acabar documentaciones, finalizar el gitHub, meter la pagina web final a la máquina virtual, crear el ejecutable de la aplicación y preparar la presentación del Reto.
+##📋 Lo que vamos a hacer en la próxima sesión
+Presentar el Reto.
+##⏳ Tareas retrasadas y finalizadas
+Todas finalizadas.
+##💬 Aspectos que mejorar y otras observaciones
+Los demons.
+
 # 20/05/2026: Benjamín Rivero
 
 ## 👥 Asistencia a la jornada de trabajo
